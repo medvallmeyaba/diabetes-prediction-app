@@ -1,0 +1,322 @@
+2026-11-06 21:46:36,390 | INFO | Prediction script strated 
+2026-11-06 21:46:53,363 | INFO | Model loaded 
+2026-11-07 20:03:42,372 | INFO | Prediction script strated 
+2026-11-07 20:03:53,304 | INFO | Model loaded 
+2026-11-28 19:24:05,353 | INFO | Prediction script strated 
+2026-11-28 19:24:14,355 | INFO | Model loaded 
+2026-11-28 19:29:41,709 | INFO | Prediction script strated 
+2026-11-28 19:29:44,253 | INFO | Model loaded 
+2026-11-28 19:30:57,201 | INFO | Prediction script strated 
+2026-11-28 19:31:00,000 | INFO | Model loaded 
+2026-11-28 19:35:59,604 | INFO | Prediction script strated 
+2026-11-28 19:36:01,865 | INFO | Model loaded 
+2026-11-28 19:36:15,020 | INFO | Prediction script strated 
+2026-11-28 19:36:17,227 | INFO | Model loaded 
+2026-11-28 19:38:05,161 | INFO | Prediction script strated 
+2026-11-28 19:38:07,573 | INFO | Model loaded 
+2026-11-28 19:39:52,126 | INFO | Prediction script strated 
+2026-11-28 19:39:54,656 | INFO | Model loaded 
+2026-11-28 19:40:05,043 | INFO | Prediction script strated 
+2026-11-28 19:40:07,111 | INFO | Model loaded 
+2026-11-28 19:43:13,021 | INFO | Prediction script strated 
+2026-11-28 19:43:14,795 | INFO | Model loaded 
+2026-11-28 19:44:27,315 | INFO | Prediction script strated 
+2026-11-28 19:44:29,156 | INFO | Model loaded 
+2026-11-28 19:47:19,384 | INFO | Prediction script strated 
+2026-11-28 19:47:23,181 | INFO | Model loaded 
+2026-11-28 19:47:36,177 | INFO | Prediction script strated 
+2026-11-28 19:47:40,063 | INFO | Model loaded 
+2026-11-28 19:48:37,025 | INFO | Prediction script strated 
+2026-11-28 19:48:39,358 | INFO | Model loaded 
+2026-11-28 19:49:17,233 | INFO | Prediction script strated 
+2026-11-28 19:49:19,444 | INFO | Model loaded 
+2026-11-28 19:50:16,139 | INFO | Prediction script strated 
+2026-11-28 19:50:18,747 | INFO | Model loaded 
+2026-11-28 19:51:00,642 | INFO | Prediction script strated 
+2026-11-28 19:51:02,967 | INFO | Model loaded 
+2026-11-28 19:51:32,502 | INFO | Prediction script strated 
+2026-11-28 19:51:35,062 | INFO | Model loaded 
+2026-11-28 19:52:53,954 | INFO | Prediction script strated 
+2026-11-28 19:52:56,768 | INFO | Model loaded 
+2026-11-28 19:54:07,291 | INFO | Prediction script strated 
+2026-11-28 19:54:09,257 | INFO | Model loaded 
+2026-11-28 19:54:23,843 | INFO | Prediction script strated 
+2026-11-28 19:54:25,664 | INFO | Model loaded 
+2026-11-28 19:55:15,275 | INFO | Prediction script strated 
+2026-11-28 19:55:17,652 | INFO | Model loaded 
+2026-11-28 19:58:58,585 | INFO | Prediction script strated 
+2026-11-28 19:59:02,630 | INFO | Model loaded 
+2026-11-28 19:59:47,081 | INFO | Prediction script strated 
+2026-11-28 19:59:51,087 | INFO | Model loaded 
+2026-11-28 20:00:09,015 | INFO | Prediction script strated 
+2026-11-28 20:00:10,942 | INFO | Model loaded 
+2026-11-28 20:01:28,336 | INFO | Prediction script strated 
+2026-11-28 20:01:30,748 | INFO | Model loaded 
+2026-11-28 20:01:37,219 | INFO | Prediction script strated 
+2026-11-28 20:01:39,390 | INFO | Model loaded 
+2026-11-28 20:02:36,206 | INFO | Prediction script strated 
+2026-11-28 20:02:38,218 | INFO | Model loaded 
+2026-11-28 20:03:01,633 | INFO | Prediction script strated 
+2026-11-28 20:03:04,113 | INFO | Model loaded 
+2026-11-28 20:03:42,603 | INFO | Prediction script strated 
+2026-11-28 20:03:46,373 | INFO | Model loaded 
+2026-11-28 20:04:13,214 | INFO | Prediction script strated 
+2026-11-28 20:04:15,426 | INFO | Model loaded 
+2026-11-28 20:07:17,913 | INFO | Prediction script strated 
+2026-11-28 20:07:19,753 | INFO | Model loaded 
+2026-11-28 20:14:45,699 | INFO | Prediction script strated 
+2026-11-28 20:14:49,203 | INFO | Model loaded 
+2026-11-28 20:15:12,068 | INFO | Prediction script strated 
+2026-11-28 20:15:14,316 | INFO | Model loaded 
+2026-11-28 20:17:34,392 | INFO | Prediction script strated 
+2026-11-28 20:17:36,888 | INFO | Model loaded 
+2026-11-28 20:18:18,223 | INFO | Prediction script strated 
+2026-11-28 20:18:21,251 | INFO | Model loaded 
+2026-11-28 20:20:37,122 | INFO | Prediction script strated 
+2026-11-28 20:20:40,660 | INFO | Model loaded 
+2026-12-03 11:37:21,047 | INFO | Prediction script strated 
+2026-12-03 11:37:28,816 | INFO | Model loaded 
+2026-12-03 11:41:53,351 | INFO | Prediction script strated 
+2026-12-03 11:41:55,881 | INFO | Model loaded 
+2026-12-03 11:42:08,812 | INFO | Trainnig script started 
+2026-12-03 11:44:12,151 | INFO | Trainnig script started 
+2026-12-03 11:44:12,202 | INFO | dataset shape : (768, 9)
+2026-12-03 11:44:14,510 | INFO | best model is : RandomForest
+2026-12-03 11:44:14,721 | INFO | Model trainning completed 
+2026-12-03 11:44:14,808 | INFO | Train Accuray 1.000
+2026-12-03 11:44:14,809 | INFO | Test Accuray 0.734
+2026-12-03 11:44:14,809 | INFO | Train classification_report 
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00       401
+           1       1.00      1.00      1.00       401
+
+    accuracy                           1.00       802
+   macro avg       1.00      1.00      1.00       802
+weighted avg       1.00      1.00      1.00       802
+
+2026-12-03 11:44:14,809 | INFO | Test classification_report 
+              precision    recall  f1-score   support
+
+           0       0.83      0.74      0.78        99
+           1       0.61      0.73      0.66        55
+
+    accuracy                           0.73       154
+   macro avg       0.72      0.73      0.72       154
+weighted avg       0.75      0.73      0.74       154
+
+2026-12-03 11:44:14,845 | INFO | Model saved to C:\Programming\ML\Projects\diabetes\models\diabetes_model.joblib
+2026-12-03 11:44:14,845 | INFO | Trainning script finished
+2026-12-03 11:47:55,921 | INFO | Prediction script strated 
+2026-12-03 11:47:58,214 | INFO | Model loaded 
+2026-12-03 11:48:06,302 | INFO | Trainnig script started 
+2026-12-03 11:48:06,311 | INFO | dataset shape : (768, 9)
+2026-12-03 11:48:09,048 | INFO | best model is : RandomForest
+2026-12-03 11:48:09,249 | INFO | Model trainning completed 
+2026-12-03 11:48:09,313 | INFO | Train Accuray 0.818
+2026-12-03 11:48:09,313 | INFO | Test Accuray 0.747
+2026-12-03 11:48:09,313 | INFO | Train classification_report 
+              precision    recall  f1-score   support
+
+           0       0.86      0.77      0.81       401
+           1       0.79      0.87      0.83       401
+
+    accuracy                           0.82       802
+   macro avg       0.82      0.82      0.82       802
+weighted avg       0.82      0.82      0.82       802
+
+2026-12-03 11:48:09,313 | INFO | Test classification_report 
+              precision    recall  f1-score   support
+
+           0       0.88      0.71      0.78        99
+           1       0.61      0.82      0.70        55
+
+    accuracy                           0.75       154
+   macro avg       0.74      0.76      0.74       154
+weighted avg       0.78      0.75      0.75       154
+
+2026-12-03 11:48:09,346 | INFO | Model saved to C:\Programming\ML\Projects\diabetes\models\diabetes_model.joblib
+2026-12-03 11:48:09,346 | INFO | Trainning script finished
+2026-12-03 11:48:26,279 | INFO | Prediction script strated 
+2026-12-03 11:48:28,876 | INFO | Model loaded 
+2026-12-03 11:52:25,614 | INFO | Prediction script strated 
+2026-12-03 11:52:29,091 | INFO | Model loaded 
+2026-12-03 11:54:55,530 | INFO | Prediction script strated 
+2026-12-03 11:54:58,507 | INFO | Model loaded 
+2026-12-03 11:54:58,884 | INFO | Trainnig script started 
+2026-12-03 11:54:58,899 | INFO | dataset shape : (768, 9)
+2026-12-03 11:55:02,435 | INFO | best model is : RandomForest
+2026-12-03 11:55:25,507 | INFO | Prediction script strated 
+2026-12-03 11:55:28,330 | INFO | Trainnig script started 
+2026-12-03 11:55:28,335 | INFO | Model loaded 
+2026-12-03 11:55:28,338 | INFO | dataset shape : (768, 9)
+2026-12-03 11:55:32,147 | INFO | best model is : RandomForest
+2026-12-03 11:55:32,557 | INFO | Model trainning completed 
+2026-12-03 11:55:32,683 | INFO | Train Accuray 0.814
+2026-12-03 11:55:32,683 | INFO | Test Accuray 0.766
+2026-12-03 11:55:32,684 | INFO | Train classification_report 
+              precision    recall  f1-score   support
+
+           0       0.84      0.77      0.81       401
+           1       0.79      0.86      0.82       401
+
+    accuracy                           0.81       802
+   macro avg       0.82      0.81      0.81       802
+weighted avg       0.82      0.81      0.81       802
+
+2026-12-03 11:55:32,684 | INFO | Test classification_report 
+              precision    recall  f1-score   support
+
+           0       0.88      0.74      0.80        99
+           1       0.63      0.82      0.71        55
+
+    accuracy                           0.77       154
+   macro avg       0.76      0.78      0.76       154
+weighted avg       0.79      0.77      0.77       154
+
+2026-12-03 11:55:32,767 | INFO | Model saved to C:\Programming\ML\Projects\diabetes\models\diabetes_model.joblib
+2026-12-03 11:55:32,768 | INFO | Trainning script finished
+2026-12-03 11:55:54,510 | INFO | Prediction script strated 
+2026-12-03 11:55:56,585 | INFO | Trainnig script started 
+2026-12-03 11:55:56,594 | INFO | dataset shape : (768, 9)
+2026-12-03 11:55:57,494 | INFO | Model loaded 
+2026-12-03 11:56:00,512 | INFO | best model is : RandomForest
+2026-12-03 11:56:01,027 | INFO | Model trainning completed 
+2026-12-03 11:56:01,180 | INFO | Train Accuray 0.830
+2026-12-03 11:56:01,180 | INFO | Test Accuray 0.753
+2026-12-03 11:56:01,181 | INFO | Train classification_report 
+              precision    recall  f1-score   support
+
+           0       0.85      0.80      0.82       401
+           1       0.81      0.86      0.84       401
+
+    accuracy                           0.83       802
+   macro avg       0.83      0.83      0.83       802
+weighted avg       0.83      0.83      0.83       802
+
+2026-12-03 11:56:01,181 | INFO | Test classification_report 
+              precision    recall  f1-score   support
+
+           0       0.87      0.73      0.79        99
+           1       0.62      0.80      0.70        55
+
+    accuracy                           0.75       154
+   macro avg       0.74      0.76      0.74       154
+weighted avg       0.78      0.75      0.76       154
+
+2026-12-03 11:56:01,292 | INFO | Model saved to C:\Programming\ML\Projects\diabetes\models\diabetes_model.joblib
+2026-12-03 11:56:01,292 | INFO | Trainning script finished
+2026-12-03 11:56:20,931 | INFO | Prediction script strated 
+2026-12-03 11:56:25,167 | INFO | Model loaded 
+2026-12-03 11:56:30,975 | INFO | Prediction script strated 
+2026-12-03 11:56:33,854 | INFO | Model loaded 
+2026-12-03 11:56:34,924 | INFO | Trainnig script started 
+2026-12-03 11:56:34,932 | INFO | dataset shape : (768, 9)
+2026-12-03 11:56:39,276 | INFO | best model is : RandomForest
+2026-12-03 11:56:39,515 | INFO | Model trainning completed 
+2026-12-03 11:56:39,636 | INFO | Train Accuray 0.814
+2026-12-03 11:56:39,636 | INFO | Test Accuray 0.714
+2026-12-03 11:56:39,636 | INFO | Train classification_report 
+              precision    recall  f1-score   support
+
+           0       0.86      0.76      0.80       401
+           1       0.78      0.87      0.82       401
+
+    accuracy                           0.81       802
+   macro avg       0.82      0.81      0.81       802
+weighted avg       0.82      0.81      0.81       802
+
+2026-12-03 11:56:39,637 | INFO | Test classification_report 
+              precision    recall  f1-score   support
+
+           0       0.86      0.67      0.75        99
+           1       0.57      0.80      0.67        55
+
+    accuracy                           0.71       154
+   macro avg       0.71      0.73      0.71       154
+weighted avg       0.76      0.71      0.72       154
+
+2026-12-03 11:56:39,687 | INFO | Model saved to C:\Programming\ML\Projects\diabetes\models\diabetes_model.joblib
+2026-12-03 11:56:39,687 | INFO | Trainning script finished
+2026-12-03 11:57:04,061 | INFO | Prediction script strated 
+2026-12-03 11:57:07,089 | INFO | Model loaded 
+2026-12-03 11:57:19,986 | INFO | Trainnig script started 
+2026-12-03 11:57:19,994 | INFO | dataset shape : (768, 9)
+2026-12-03 11:57:23,868 | INFO | best model is : RandomForest
+2026-12-03 11:57:25,022 | INFO | Model trainning completed 
+2026-12-03 11:57:25,186 | INFO | Train Accuray 0.817
+2026-12-03 11:57:25,186 | INFO | Test Accuray 0.753
+2026-12-03 11:57:25,187 | INFO | Train classification_report 
+              precision    recall  f1-score   support
+
+           0       0.84      0.78      0.81       401
+           1       0.80      0.85      0.82       401
+
+    accuracy                           0.82       802
+   macro avg       0.82      0.82      0.82       802
+weighted avg       0.82      0.82      0.82       802
+
+2026-12-03 11:57:25,187 | INFO | Test classification_report 
+              precision    recall  f1-score   support
+
+           0       0.88      0.72      0.79        99
+           1       0.62      0.82      0.70        55
+
+    accuracy                           0.75       154
+   macro avg       0.75      0.77      0.75       154
+weighted avg       0.78      0.75      0.76       154
+
+2026-12-03 11:57:25,291 | INFO | Model saved to C:\Programming\ML\Projects\diabetes\models\diabetes_model.joblib
+2026-12-03 11:57:25,292 | INFO | Trainning script finished
+2026-12-03 11:58:16,095 | INFO | Prediction script strated 
+2026-12-03 11:58:19,961 | INFO | Model loaded 
+2026-12-03 11:58:46,422 | INFO | Prediction script strated 
+2026-12-03 11:58:48,338 | INFO | Trainnig script started 
+2026-12-03 11:58:48,347 | INFO | dataset shape : (768, 9)
+2026-12-03 11:58:49,315 | INFO | Model loaded 
+2026-12-03 11:58:51,742 | INFO | best model is : RandomForest
+2026-12-03 11:58:52,265 | INFO | Model trainning completed 
+2026-12-03 11:58:52,363 | INFO | Train Accuray 0.813
+2026-12-03 11:58:52,363 | INFO | Test Accuray 0.760
+2026-12-03 11:58:52,363 | INFO | Test classification_report 
+              precision    recall  f1-score   support
+
+           0       0.88      0.73      0.80        99
+           1       0.62      0.82      0.71        55
+
+    accuracy                           0.76       154
+   macro avg       0.75      0.77      0.75       154
+weighted avg       0.79      0.76      0.76       154
+
+2026-12-03 11:58:52,480 | INFO | Model saved to C:\Programming\ML\Projects\diabetes\models\diabetes_model.joblib
+2026-12-03 11:58:52,480 | INFO | Trainning script finished
+2026-12-03 12:02:27,560 | INFO | Prediction script strated 
+2026-12-03 12:03:32,305 | INFO | Prediction script strated 
+2026-12-03 12:04:26,161 | INFO | Prediction script strated 
+2026-12-03 12:04:31,508 | INFO | Trainnig script started 
+2026-12-03 12:04:31,522 | INFO | dataset shape : (768, 9)
+2026-12-03 12:04:34,804 | INFO | best model is : RandomForest
+2026-12-03 12:04:35,210 | INFO | Model trainning completed 
+2026-12-03 12:04:35,305 | INFO | Train Accuray 0.817
+2026-12-03 12:04:35,305 | INFO | Test Accuray 0.753
+2026-12-03 12:04:35,305 | INFO | Test classification_report 
+              precision    recall  f1-score   support
+
+           0       0.87      0.73      0.79        99
+           1       0.62      0.80      0.70        55
+
+    accuracy                           0.75       154
+   macro avg       0.74      0.76      0.74       154
+weighted avg       0.78      0.75      0.76       154
+
+2026-12-03 12:04:35,380 | INFO | Model saved to C:\Programming\ML\Projects\diabetes\models\diabetes_model.joblib
+2026-12-03 12:04:35,380 | INFO | Trainning script finished
+2026-12-03 12:07:54,292 | INFO | Prediction script strated 
+2026-12-03 13:14:43,544 | INFO | Prediction script strated 
+2026-12-03 13:14:47,867 | INFO | Model loaded 
+2026-12-03 13:28:10,846 | INFO | Prediction script strated 
+2026-12-03 13:28:13,304 | INFO | Model loaded 
+2026-12-03 13:28:53,385 | INFO | Prediction script strated 
+2026-12-03 13:28:56,013 | INFO | Model loaded 
+2026-12-03 14:18:18,225 | INFO | Prediction script strated 
+2026-12-03 14:18:33,712 | INFO | Prediction script strated 
