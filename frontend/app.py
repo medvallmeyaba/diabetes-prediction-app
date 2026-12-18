@@ -2,9 +2,13 @@ import streamlit as st
 from fastapi import FastAPI
 from pydantic import BaseModel
 import requests
+
 import os
 
-API_URL="http://backend:8000/predict"  # to communicate with FastAPI 
+API_URL = os.getenv(
+    "BACKEND_URL",
+    "http://localhost:8000"
+)                            # to communicate with FastAPI 
 # set configuration
 
 st.set_page_config(
