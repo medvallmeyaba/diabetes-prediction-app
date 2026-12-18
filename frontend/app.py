@@ -48,8 +48,10 @@ if st.button("predict"):
                     "DiabetesPedigreeFunction": Dpf,
                     "Age": Age
                 }
-    response=requests.post(f"{API_URL}/predict",json=diabetes_input)
-    
+    response = requests.post(
+        f"{API_URL}/predict",
+        json=diabetes_input
+    )    
     if response.status_code !=200:
         st.error("somthing went wrong , try again !")
         st.stop()  # Stop streamlit script if API request fails 
