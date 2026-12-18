@@ -10,7 +10,6 @@ API_URL = os.getenv(
     "http://localhost:8000"
 )                            # to communicate with FastAPI 
 # set configuration
-
 st.set_page_config(
         page_title="Diabetes Prediction App",
         page_icon=" .",
