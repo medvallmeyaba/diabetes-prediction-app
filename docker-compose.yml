@@ -1,12 +1,14 @@
 
 services:
   backend:
+    image: diabetes-backend
     build:
       context: ./backend
     ports:
       - "8000:8000"
 
   frontend:
+    image: diabetes-frontend
     build:
       context: ./frontend
     ports:

@@ -13,7 +13,7 @@ This a small ML app code for diabetes Prediction
  - Build server local  using FASTAPI unicorn main:app --realod
  - run app -> streamlit run app.py 
 
-**Build the docker image** -> docker build -t diabetes-api .
+**Build the docker image** -> docker compose build .
 
 **run the containers** -> docker run -p 8000:8000 diabetes-backend
                        -> docker run -p 8501:8501 diabetes-frontend
@@ -28,6 +28,8 @@ This a small ML app code for diabetes Prediction
 
 ***docker compose up -d*** -> to start project 
 ***docker compose down*** -> to stop everything  
+***docker images*** -> list images 
+***docker rmi -f iamge_name*** -> to remove image 
 
 
 https://github.com/medvallmeyaba/diabetes-prediction-app.git
