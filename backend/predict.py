@@ -2,13 +2,13 @@ from pathlib import Path
 import os
 import logging
 from joblib import load
-from dotenv import load_dotenv
+# from dotenv import load_dotenv
 
 import pandas as pd
 
 
 try:
-        load_dotenv()
+        # load_dotenv()
         PROJECT_ROOT = Path(__file__).resolve().parent    
         BASE_DIR = Path(__file__).resolve().parent
         MODEL_PATH = BASE_DIR / "models" / "diabetes_model.joblib" 
