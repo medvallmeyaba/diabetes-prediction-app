@@ -1,8 +1,10 @@
 
 import streamlit as st
 import requests
+
 import os
 
+<<<<<<< HEAD
 # FastAPI connection
 API_URL = os.getenv(
     "BACKEND_URL",
@@ -10,6 +12,13 @@ API_URL = os.getenv(
 ).rstrip("/")
 
 # Page configuration
+=======
+API_URL = os.getenv(
+    "BACKEND_URL",
+    "http://localhost:8000"
+)                            # to communicate with FastAPI 
+# set configuration
+>>>>>>> 48fca6533523e05705b511a8dfa2fae4988c537d
 st.set_page_config(
     page_title="Diabetes Prediction App",
     page_icon="🩺",
@@ -130,6 +139,7 @@ with col2:
 if st.button(t["predict"], use_container_width=True):
 
     diabetes_input = {
+<<<<<<< HEAD
         "Pregnancies": Pregnancies,
         "Glucose": Glucose,
         "BloodPressure": BloodPressure,
@@ -139,6 +149,24 @@ if st.button(t["predict"], use_container_width=True):
         "DiabetesPedigreeFunction": Dpf,
         "Age": Age
     }
+=======
+                    "Pregnancies":Pregnancies ,
+                    "Glucose": Glucose,
+                    "BloodPressure": BloodPressure,
+                    "SkinThickness": SkinThickness,
+                    "Insulin": Insulin,
+                    "BMI": BMI,
+                    "DiabetesPedigreeFunction": Dpf,
+                    "Age": Age
+                }
+    response = requests.post(
+        f"{API_URL}/predict",
+        json=diabetes_input
+    )    
+    if response.status_code !=200:
+        st.error("somthing went wrong , try again !")
+        st.stop()  # Stop streamlit script if API request fails 
+>>>>>>> 48fca6533523e05705b511a8dfa2fae4988c537d
 
     try:
         response = requests.post(
@@ -151,6 +179,7 @@ if st.button(t["predict"], use_container_width=True):
 
         results = response.json()
 
+<<<<<<< HEAD
         prediction = results["prediction"]
         probability = results["probability"]
 
@@ -171,3 +200,14 @@ if st.button(t["predict"], use_container_width=True):
 
     except (KeyError, ValueError, TypeError):
         st.error(t["error"])
+=======
+    if prediction == 1:
+        st.error("Diabtes **(+ve)**")
+    else:
+        st.success("no Diabtes **(-ve)**")
+    
+    st.metric(
+            label="diabetes Probability ",
+            value=f"{probability:.2%}"    )
+    
+>>>>>>> 48fca6533523e05705b511a8dfa2fae4988c537d
